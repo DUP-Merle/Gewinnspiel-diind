@@ -1,14 +1,212 @@
-
-        <!doctype html>
+<!doctype html>
 <html lang="de">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Gewinnspiel</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <h1>Gewinnspiel-Seite</h1>
-    <p>Wenn du das siehst, funktioniert GitHub Pages.</p>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gewinnspiel – Wer gehört auf die Award-Bühne?</title>
+  <meta name="description" content="Empfehlen Sie auszeichnungswürdige Unternehmen und sichern Sie sich die Chance auf einen exklusiven Gewinn.">
+
+  <style>
+    :root{
+      --navy:#0b2a4a;
+      --orange:#f28c00;
+      --bg:#f6f7f9;
+      --text:#0f172a;
+      --muted:#475569;
+      --card:#ffffff;
+      --border:#e5e7eb;
+      --radius:14px;
+      --shadow:0 10px 30px rgba(15,23,42,.08);
+      --max:1100px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      color:var(--text);
+      line-height:1.6;
+    }
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 18px;
+    }
+
+    /* HERO */
+    .hero{
+      position:relative;
+      min-height:420px;
+      display:flex;
+      align-items:center;
+      color:#fff;
+      background:url("HERO_BILD_URL_HIER_EINTRAGEN") center/cover no-repeat;
+    }
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,.55);
+    }
+    .hero-content{
+      position:relative;
+      text-align:center;
+      width:100%;
+      padding:60px 0;
+    }
+    .hero h1{
+      font-size:clamp(34px,4vw,54px);
+      margin:0;
+    }
+    .hero p{
+      max-width:720px;
+      margin:16px auto 24px;
+      font-size:18px;
+      opacity:.95;
+    }
+    .btn{
+      display:inline-block;
+      padding:12px 22px;
+      border-radius:999px;
+      font-weight:700;
+      margin:6px;
+    }
+    .btn-primary{
+      background:var(--orange);
+      color:#111;
+    }
+    .btn-secondary{
+      border:1px solid #fff;
+      color:#fff;
+    }
+
+    section{padding:56px 0}
+    .bg{background:var(--bg)}
+
+    h2{
+      text-align:center;
+      font-size:30px;
+      margin-bottom:12px;
+    }
+    .lead{
+      text-align:center;
+      max-width:720px;
+      margin:0 auto 36px;
+      color:var(--muted);
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:20px;
+    }
+
+    .grid{
+      display:grid;
+      gap:20px;
+    }
+    @media(min-width:900px){
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+    }
+
+    .cta{
+      text-align:center;
+      max-width:800px;
+      margin:0 auto;
+    }
+
+    .doc{
+      max-width:900px;
+      margin:0 auto;
+    }
+    .doc p{margin:6px 0;color:var(--muted)}
+
+    footer{
+      background:var(--navy);
+      color:#fff;
+      padding:40px 0 20px;
+      margin-top:40px;
+    }
+    footer p{opacity:.75;font-size:14px}
+  </style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="container hero-content">
+    <h1>Wer gehört auf die Award-Bühne?</h1>
+    <p>Empfehlen Sie auszeichnungswürdige Unternehmen und sichern Sie sich die Chance auf einen exklusiven Gewinn.</p>
+    <a href="#teilnehmen" class="btn btn-primary">Jetzt teilnehmen</a>
+    <a href="#gewinn" class="btn btn-secondary">Mehr zum Gewinn</a>
+  </div>
+</header>
+
+<main>
+
+<section id="gewinn" class="bg">
+  <div class="container">
+    <h2>Ihr Gewinn: Segeln auf der legendären Sea Cloud</h2>
+    <p class="lead">Erleben Sie maritimen Luxus auf einem der schönsten Segelschiffe der Welt.</p>
+
+    <img src="GEWINN_BILD_URL_HIER_EINTRAGEN" alt="Sea Cloud">
+
+    <div class="grid grid-3" style="margin-top:32px">
+      <div class="card">
+        <strong>Wertgutschein</strong>
+        <p>Ein exklusiver Reisegutschein im Wert von 15.000 Euro.</p>
+      </div>
+      <div class="card">
+        <strong>Tradition trifft Moderne</strong>
+        <p>Klassische Segelkunst kombiniert mit modernem Komfort.</p>
+      </div>
+      <div class="card">
+        <strong>Einmaliges Erlebnis</strong>
+        <p>Eine Reise, die nur wenige Menschen erleben dürfen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teilnehmen">
+  <div class="container cta">
+    <h2>Jetzt teilnehmen</h2>
+    <p class="lead">Die Teilnahme erfolgt über ein externes Formular. Der Link wird in Kürze ergänzt.</p>
+    <a class="btn btn-primary">Zur Teilnahme (kommt später)</a>
+  </div>
+</section>
+
+<section class="bg">
+  <div class="container doc">
+    <h2>Teilnahmebedingungen</h2>
+    <p><strong>1. Veranstalter</strong><br>Platzhaltertext</p>
+    <p><strong>2. Teilnahmeberechtigung</strong><br>Platzhaltertext</p>
+    <p><strong>3. Gewinn</strong><br>Platzhaltertext</p>
+    <p>Stand: Februar 2026</p>
+  </div>
+</section>
+
+<section>
+  <div class="container doc">
+    <h2>Datenschutzerklärung</h2>
+    <p><strong>1. Gegenstand</strong><br>Platzhaltertext</p>
+    <p><strong>2. Datenverarbeitung</strong><br>Platzhaltertext</p>
+    <p>Stand: Februar 2026</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 – Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+
+</body>
 </html>
